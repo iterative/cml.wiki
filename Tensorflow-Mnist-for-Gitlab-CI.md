@@ -345,7 +345,8 @@ stages:
   
 dvc:
   stage: dvc_action_run
-  image: davidgortega/dvc:0.1.6
+  image: dvcorg/dvc-cml:latest
+
   variables:
     repro_targets: 'eval.dvc'
   script:
