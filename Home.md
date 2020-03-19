@@ -1,1 +1,2 @@
-[Tensorflow-Mnist-for-Gitlab-CI](https://github.com/iterative/dvc-cml/wiki/Tensorflow-Mnist-for-Gitlab-CI)
+ - [Tensorflow Mnist for Github CI](https://github.com/iterative/dvc-cml/wiki/Tensorflow-Mnist-for-Github-CI)  
+ - [Tensorflow Mnist for Gitlab CI](https://github.com/iterative/dvc-cml/wiki/Tensorflow-Mnist-for-Gitlab-CI)
