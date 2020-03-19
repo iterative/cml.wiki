@@ -349,7 +349,8 @@ on: [push, pull_request]
 jobs:
   dvc:
     runs-on: ubuntu-latest
-    container: docker://davidgortega/dvc:0.1.6
+    container: docker://dvcorg/dvc-cml:latest
+
     steps:
       - uses: actions/checkout@v2
       
