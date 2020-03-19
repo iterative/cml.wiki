@@ -286,7 +286,7 @@ with tf.Session() as sess:
 
     pred = sess.run([softmax, accuracy], feed_dict=feed_dict)
     with open(os.path.join(dirname, '../metrics/eval.json'), 'w') as outfile:
-        json.dump({ "accuracy" : str(pred[1]) }, outfile)
+        json.dump({ "accuracy" : pred[1].item() }, outfile)
 
 ```
 </details>
