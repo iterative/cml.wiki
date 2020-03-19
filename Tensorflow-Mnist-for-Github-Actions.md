@@ -1,4 +1,4 @@
-This is an introductory example of how to create a ci/cd pipeline with Dvc-action and [Github actions](https://help.github.com/en/actions).
+This is an introductory example of how to create a ci/cd pipeline with DVC-CML and [Github actions](https://help.github.com/en/actions).
 
 ## Setup
 
@@ -379,7 +379,7 @@ git push
 
 ## Overview
 
-Congratulations! 🎉 you have created your first CD ML pipeline with dvc-cicd
+Congratulations! 🎉 you have created your first CD ML pipeline with DVC-CML
 Let's check what it's going to happen. 
 
 #### 1. Github actions will run your workflow file every time that you push or do a pull request:
@@ -392,14 +392,14 @@ runs-on: ubuntu-latest
 ```
 however it could be running in your own servers with GPUs if needed! 😃 Check how to run [your own runners](https://help.github.com/en/actions/automating-your-workflow-with-github-actions/adding-self-hosted-runners)
 
-#### 2. If your dvc pipeline changes Dcv-cicd will take care of managing your pipeline outputs
+#### 2. If your dvc pipeline changes DVC-CML will take care of managing your pipeline outputs
 Every push/PR dvc repro will be executed if your dvc pipeline has changed, and only if has changed, allowing you to treat every branch or commit as a new experiment if you change your pipeline or treat it just as a normal git push if the pipeline does not change. 
 
 Go to your commits section in your github repo. If everything went fine you will see that the action run properly and you will see another commit by the github action agent.
 
-Dvc-cicd ran the dvc repro for you (doing the train and eval stages) and then pushed your changes into git and dvc! 🚀 
+DVC-CML ran the dvc repro for you (doing the train and eval stages) and then pushed your changes into git and dvc! 🚀 
 
-#### 3. Dvc-cicd creates a DVC Report as a Github check.
+#### 3. DVC-CML creates a DVC Report as a Github check.
 This is the place where you can see how your experiment went, telling you the files that changed and the metrics.
 
 
