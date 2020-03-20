@@ -24,10 +24,10 @@ touch metrics/.gitkeep
 pip install tensorflow wget
 ```
 
-#### 6. Create code/Mnist.py file with the following content
+#### 6. Create code/mnist.py file with the following content
 <details>
 <summary>
-code/Mnist.py
+code/mnist.py
 </summary>
 
 ```python
@@ -299,7 +299,7 @@ dvc remote add -d myremote s3://your-s3-bucket/dvc-mnist-example
 
 #### 10. Setup project data
 ```sh
-python code/Mnist.py data
+python code/mnist.py data
 ```
 If everything has gone fine, you should have two folders inside data:
  - train
