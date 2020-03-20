@@ -190,7 +190,7 @@ from tensorflow.python.util import deprecation
 deprecation._PRINT_DEPRECATION_WARNINGS = False
 tf.disable_v2_behavior()
 
-import Mnist
+import mnist
 
 dirname = os.path.dirname(__file__)
 
@@ -264,7 +264,7 @@ from tensorflow.python.util import deprecation
 deprecation._PRINT_DEPRECATION_WARNINGS = False
 tf.disable_v2_behavior()
 
-import Mnist
+import mnist
 
 dirname = os.path.dirname(__file__)
 
@@ -372,7 +372,7 @@ jobs:
 #### 13. You can now commit and push your first code to your repo
 ```sh
 git add --all
-git commit -m "first commit"
+git commit -m "mnist ready"
 
 dvc push
 git push
