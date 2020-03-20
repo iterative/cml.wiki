@@ -192,8 +192,8 @@ import mnist
 
 dirname = os.path.dirname(__file__)
 
-train_labels, train_images = Mnist.read_csv(os.path.join(dirname, '../data/mnist_train.csv'))
-DATASET = Mnist.DataSet(train_images, train_labels)
+train_labels, train_images = mnist.read_csv(os.path.join(dirname, '../data/mnist_train.csv'))
+DATASET = mnist.DataSet(train_images, train_labels)
 OUT = os.path.join(dirname, "../models/mnist")
 
 batch_size = 128
@@ -244,7 +244,6 @@ with tf.Session() as session:
             "num_steps": num_steps, 
             "learning_rate": learning_rate,  
             "took" : (time.time() - start) / 1000 }, outfile)
-
 ```
 </details>
 
