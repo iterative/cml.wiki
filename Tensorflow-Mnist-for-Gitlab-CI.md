@@ -336,7 +336,7 @@ dvc run --no-exec \
 
 <details>
 <summary>
-.github/workflows/defaul.yaml
+.gitlab-ci.yml
 </summary>
 
 ```yaml
