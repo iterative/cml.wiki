@@ -265,7 +265,7 @@ import mnist
 
 dirname = os.path.dirname(__file__)
 
-LABELS, IMAGES = Mnist.read_csv(os.path.join(dirname, '../data/mnist_test.csv'))
+LABELS, IMAGES = mnist.read_csv(os.path.join(dirname, '../data/mnist_test.csv'))
 
 META = os.path.join(dirname, '../models/mnist.meta')
 MODELS = os.path.join(dirname, '../models/')
@@ -286,7 +286,6 @@ with tf.Session() as sess:
     pred = sess.run([softmax, accuracy], feed_dict=feed_dict)
     with open(os.path.join(dirname, '../metrics/eval.json'), 'w') as outfile:
         json.dump({ "accuracy" : pred[1].item() }, outfile)
-
 ```
 </details>
 
