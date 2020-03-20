@@ -334,11 +334,11 @@ dvc run --no-exec \
     python code/eval.py
 ```
 
-#### 12. Create .github/workflows/default.yaml file with the following content:
+#### 12. Create .github/workflows/dvc.yaml file with the following content:
 
 <details>
 <summary>
-.github/workflows/defaul.yaml
+.github/workflows/dvc.yaml
 </summary>
 
 ```yaml
