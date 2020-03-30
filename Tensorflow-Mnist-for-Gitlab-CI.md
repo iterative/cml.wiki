@@ -358,15 +358,15 @@ dvc:
  1. Log in to GitLab.
  2. In the upper-right corner, click your avatar and select Settings.
  3. On the User Settings menu, select Access Tokens.
- 4. Use GITLAB_TOKEN as name and optional expiry date for the token.
+ 4. Use repo_token as name and optional expiry date for the token.
  5. Choose api, read repository and write repository.
  6. Click the Create personal access token button.
 
-![image](https://user-images.githubusercontent.com/414967/76780405-4605a680-67ad-11ea-83dc-b2c329d1e727.png)
+![image](https://user-images.githubusercontent.com/414967/77928817-2d1aec00-72a9-11ea-94a7-dcc963c9ce43.png)
 
-#### 12.b. Setup your AWS credentials and your GITLAB_TOKEN as masked [enviroment variables in your repo](https://docs.gitlab.com/ee/ci/variables/README.html).
+#### 12.b. Setup your AWS credentials and your repo_token as masked [enviroment variables in your repo](https://docs.gitlab.com/ee/ci/variables/README.html).
 
-![image](https://user-images.githubusercontent.com/414967/76780540-87965180-67ad-11ea-91c6-4b182cac2e5d.png) 
+![image](https://user-images.githubusercontent.com/414967/77928558-db726180-72a8-11ea-9ca4-a3c17ea68f9f.png) 
 
 #### 13. You can now commit and push your first code to your repo
 ```sh
