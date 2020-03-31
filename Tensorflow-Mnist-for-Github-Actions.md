@@ -18,6 +18,8 @@ mkdir models metrics code
 touch models/.gitkeep
 touch metrics/.gitkeep
 
+echo -e "tensorflow\nwget" >> requirements.txt
+
 mkdir -p .github/workflows
 ```
 
@@ -360,7 +362,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           repro_targets: eval.dvc
         run: |
-          pip install tensorflow wget
+          pip install -r requirements.txt
           dvc_action_run
 ```
 </details>
