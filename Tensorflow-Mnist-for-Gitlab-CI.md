@@ -17,6 +17,8 @@ git clone your-repo-url
 mkdir models metrics code
 touch models/.gitkeep
 touch metrics/.gitkeep
+
+echo -e "tensorflow\nwget" >> requirements.txt
 ```
 
 #### 5. Install requirements:
@@ -348,7 +350,7 @@ dvc:
   variables:
     repro_targets: 'eval.dvc'
   script:
-    - pip install tensorflow wget
+    - pip install -r requirements.txt
     - dvc_action_run
 
 ```
