@@ -362,6 +362,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           repro_targets: eval.dvc
         run: |
+          apt-get update && apt-get install -y python-pip && pip install --upgrade pip
           pip install -r requirements.txt
           dvc_action_run
 ```
