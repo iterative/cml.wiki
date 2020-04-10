@@ -352,7 +352,7 @@ dvc:
   script:
     - apt-get update && apt-get install -y python-pip && pip install --upgrade pip
     - pip install -r requirements.txt
-    - dvc_action_run
+    - dvc_cml_run
 
 ```
 </details>
