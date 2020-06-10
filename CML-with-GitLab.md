@@ -45,7 +45,7 @@ Tada, 🎩✨ `repo_token` is saved! You can follow this procedure (specifically
 [Follow GitLab's instructions](https://gitlab.com/andronovhopf/prettypretty/-/settings/ci_cd) to set up a runner manually or with a Kubernetes cluster. 
 
 ## A library of sample projects
-[Basic CML project](https://gitlab.com/iterative.ai/cml-base-case)
-[CML with DVC to pull data](https://gitlab.com/iterative.ai/cml-dvc-case)
-[CML with Tensorboard](https://gitlab.com/iterative.ai/cml-tensorboard-case)
+- [Basic CML project](https://gitlab.com/iterative.ai/cml-base-case)
+- [CML with DVC to pull data](https://gitlab.com/iterative.ai/cml-dvc-case)
+- [CML with Tensorboard](https://gitlab.com/iterative.ai/cml-tensorboard-case)
 
