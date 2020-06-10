@@ -27,9 +27,8 @@ cml:
 CML in GitLab works exactly as in GitHub except for a few conventions:
 
 ## Secrets
-In GitLab, secrets are created by navigating to `Settings`->`CI/CD`->`Variables`. To use CML, you _must_ create a secret called `repo_token` whose value is a Personal Access Token. 
+To use CML, you _must_ create a secret called `repo_token` whose value is a Personal Access Token:
 
-Steps:
 1. Create a Personal Access Token by navigating to **User Settings** &rightarrow; **Access Tokens**. 
 
 2. In the "Name" field, type "repo_token" and check boxes to select "api", "read_repository" and "write_repository". Then click "Create personal access token".
