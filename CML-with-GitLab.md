@@ -41,6 +41,12 @@ To use CML, you _must_ create a variable called `repo_token` whose value is a Pe
 
 Tada, 🎩✨ `repo_token` is saved! You can follow this procedure (specifically, steps 4 & 5) for adding other secrets, like access credentials for cloud storage, 
 
+## Using CML with DVC
+Please see the example on our README, noting the following differences:
+
+- In GitHub Actions, users must run `git fetch --prune --unshallow` before functions like `dvc metrics diff` or `dvc plots diff` which compare commits. In GitLab CI, please run `git fetch --prune`, deleting the `--unshallow` flag.
+- Repository credentials are still required, but are entered as Variables instead of Secrets. 
+
 ## Using self-hosted runners
 [Follow GitLab's instructions](https://gitlab.com/andronovhopf/prettypretty/-/settings/ci_cd) to set up a runner manually or with a Kubernetes cluster. 
 
