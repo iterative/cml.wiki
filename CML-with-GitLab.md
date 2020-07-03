@@ -37,7 +37,7 @@ To use CML, you _must_ create a variable called `repo_token` whose value is a Pe
 
 4. In your GitLab project, navigate to **Settings** &rightarrow; **CI/CD** &rightarrow; **Variables**. 
 
-5. Click "Add Variable". In the Key field, type "repo_token". In the Value field, paste your Personal Access Token. Check the "Mask variable" box, and then save the variable by clicking "Add variable" at the bottom of the dialog box. 
+5. Click "Add Variable". In the Key field, type "repo_token". In the Value field, paste your Personal Access Token. Check the "Mask variable" box, uncheck "Protect variable", and then save the variable by clicking "Add variable" at the bottom of the dialog box. 
 
 Tada, 🎩✨ `repo_token` is saved! You can follow this procedure (specifically, steps 4 & 5) for adding other secrets, like access credentials for cloud storage, 
 
@@ -51,4 +51,5 @@ Please see the example on our README, noting one difference: repository credenti
 - [Basic CML project](https://gitlab.com/iterative.ai/cml-base-case)
 - [CML with DVC to pull data](https://gitlab.com/iterative.ai/cml-dvc-case)
 - [CML with Tensorboard](https://gitlab.com/iterative.ai/cml-tensorboard-case)
+- [CML with EC2 GPU](https://gitlab.com/iterative.ai/cml-cloud-case)
 
