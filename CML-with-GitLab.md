@@ -1,6 +1,6 @@
 CML is designed to work with both GitHub Actions and GitLab CI. Here, we'll discuss setting up CML with GitLab. 
 
-CML works with GitLab CI and allows you to generate visual reports about your workflow on Merge Requests:
+CML allows you to generate visual reports about your workflow on Merge Requests:
 ![CML Report on GitLab](https://github.com/iterative/cml/blob/readme_redo/imgs/GitLab_CML_report.png)
 
 The key file in any GitLab CI project is `.gitlab-ci.yml`. For example, to generate the report pictured above, your `.gitlab-ci.yml` file should look like this:
