@@ -29,6 +29,7 @@ pipelines:
 
 ```
 
+To see this CML report in context, [check out our project repo](https://bitbucket.org/iterativeai/cml_base_case/commits/6e3ed59b857319630763de7b3d608194fd6f713a).
 
 ## Repository variables
 You'll need to create a variable called `repo_token` so CML can authenticate with the Bitbucket Cloud API. Because the API requires a username and password, you have two options:
@@ -48,6 +49,6 @@ Whichever you choose, the steps to create your `repo_token` will be the same:
 At this time, Bitbucket Pipelines do not support self-hosted runners. Please [see their official docs](https://bitbucket.org/product/features/pipelines) to learn more about pricing options if you have significant computing needs. 
 
 ## Sample repository
-Check out our [sample CML project repository in Bitbucket Cloud](https://bitbucket.org/iterativeai/cml_base_case/src/master/).
+Check out our [sample CML project repository in Bitbucket Cloud](https://bitbucket.org/iterativeai/cml_base_case/).
 
 
