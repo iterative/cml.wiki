@@ -39,7 +39,8 @@ You'll need to create a variable called `repo_token` so CML can authenticate wit
 
 Whichever you choose, the steps to create your `repo_token` will be the same:
 
-1. Use a Base64 encoder of your choice to encode the string, `username:password`. For example, if my username is `elle` and my password is `caketastesgreat`, I will use an encoder (such as [this one](https://www.base64encode.net/)) to transform the string `elle:caketastesgreat` to `ZWxsZTpjYWtldGFzdGVzZ3JlYXQNCg==`.
+1. Use a Base64 encoder of your choice to encode your username and password: 
+```printf  $USERNAME:$PASSWORD | base64```. Copy the resulting token.
 2. In your repository, go to **Repository Settings** -> **Repository Variables**.
 3. In the field "Name", enter `repo_token`. 
 4. In the field "Value", enter your Base64 transformed string. 
