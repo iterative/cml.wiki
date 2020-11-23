@@ -1,1 +1,2 @@
 - [Using CML with GitLab](https://github.com/iterative/cml/wiki/CML-with-GitLab)
+- [Using CML with BitBucket Cloud](https://github.com/iterative/cml/wiki/CML-with-Bitbucket-Cloud)
