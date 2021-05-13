@@ -2,7 +2,7 @@
 
 ## Contributions
 
-PR tests won't all pass due to missing credentials. Don't worry - we're working on it!
+PR tests won't all pass due to missing credentials. Don't worry - we're [working on it](https://github.com/iterative/cml/issues/183)!
 
 ## Maintainers: New Release
 
