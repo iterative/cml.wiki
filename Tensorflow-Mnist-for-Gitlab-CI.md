@@ -1,3 +1,5 @@
+# WARNING: outdated/old docs
+
 This is an introductory example of how to create a ci/cd pipeline with DVC-CML in Gitlab CI/CD Pipelines.
 
 ## Setup

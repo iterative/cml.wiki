@@ -1,3 +1,5 @@
+# WARNING: outdated/old docs
+
 This is an introductory example of how to create a ci/cd pipeline with DVC-CML and [Github actions](https://help.github.com/en/actions).
 
 ## Setup
