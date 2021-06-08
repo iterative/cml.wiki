@@ -1,3 +1,5 @@
+All CML commands are supported on all backends. Exceptions are listed below.
+
 Feature | GitHub | GitLab | BitBucket
 ------- | ------ | ------ | ---------
 Native upload | :x: | :heavy_check_mark: | :x:
