@@ -31,4 +31,4 @@ See [Arguments](https://github.com/iterative/cml#arguments).
    $ ssh -i key.pem ubuntu@IP_ADDRESS
    ```
 
-_Note: the `IP_ADDRESS` placeholder should be replaced by the instance address returned by `cml-runner` after a succesful execution._
+_Note: the `IP_ADDRESS` placeholder should be replaced by the instance address returned by `cml-runner` after a succesful execution; search for `instanceIp` on the logs to find it._
