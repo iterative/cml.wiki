@@ -6,7 +6,7 @@ Pull request tests won't run until maintainers approve them.
 
 ## Coding conventions
 
-As per @DavidGOrtega, all the CML JavaScript code should follow the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript).
+As per @DavidGOrtega, all the CML JavaScript code should follow the [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) (?)
 
 ## Maintenance
 ### New pull requests
