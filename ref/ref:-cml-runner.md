@@ -4,6 +4,8 @@ Starts a runner locally or in cloud providers.
 
 See [Arguments](https://github.com/iterative/cml#arguments).
 
+Note: see [iterative/dvc.org#2312](https://github.com/iterative/dvc.org/pull/2312), [iterative/dvc.org#2321](https://github.com/iterative/dvc.org/pull/2321) and the result of all that review work, [dvc.org/doc/cml/self-hosted-runners#options](https://dvc.org/doc/cml/self-hosted-runners#options).
+
 ## Options
 
 * `--reuse` — don't create a new runner if the repository already has one registered with the same `--name` or including all the specified `--labels`, [even if it's busy](https://github.com/iterative/cml/issues/610).
