@@ -6,6 +6,7 @@ See [Arguments](https://github.com/iterative/cml#arguments).
 
 ## Options
 
+* `--reuse` — don't create a new runner if the repository already has one registered with the same `--name` or including all the specified `--labels`, [even if it's busy](https://github.com/iterative/cml/issues/610).
 * `--cloud-ssh-private=<key>` — private key (RSA PEM) to provision the runner instance; only supported on AWS and Azure, intended for debugging purposes.
 
 ## Examples
