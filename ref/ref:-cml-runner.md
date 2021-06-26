@@ -4,9 +4,9 @@ Starts a runner locally or in cloud providers.
 
 See [Arguments](https://github.com/iterative/cml#arguments).
 
->> :bulb: _See also [iterative/dvc.org#2312](https://github.com/iterative/dvc.org/pull/2312), [iterative/dvc.org#2321](https://github.com/iterative/dvc.org/pull/2321) and the result of all that review work, [dvc.org/doc/cml/self-hosted-runners#options](https://dvc.org/doc/cml/self-hosted-runners#options)._
-> ***
 >> :crossed_swords: _As per [iterative/dvc.org#2321 (comment)](https://github.com/iterative/dvc.org/pull/2321#discussion_r600458985), the section should not be named Arguments, but **Options**._
+> ***
+>> :bulb: _See also [iterative/dvc.org#2312](https://github.com/iterative/dvc.org/pull/2312), [iterative/dvc.org#2321](https://github.com/iterative/dvc.org/pull/2321) and the result of all that review work, [dvc.org/doc/cml/self-hosted-runners#options](https://dvc.org/doc/cml/self-hosted-runners#options)._
 
 ## Options
 
