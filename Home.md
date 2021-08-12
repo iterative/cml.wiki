@@ -11,4 +11,4 @@ In future this will be moved to <https://cml.dev/doc>.
 - Command Reference
   + see the `ref: ` pages in the panel on the right
 - [Unsupported Features on some Backends](https://github.com/iterative/cml/wiki/Backend-Supported-Features)
-- [Contributing/Developers](https://github.com/iterative/cml/wiki/Contributing)
+- [Contributing/Developers](https://cml.dev/doc/contributing)
