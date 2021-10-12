@@ -1,3 +1,1 @@
-# Command Reference: `cml-pr`
-
-Create a pull request.
+Content migrated to <https://cml.dev/doc/ref/pr>

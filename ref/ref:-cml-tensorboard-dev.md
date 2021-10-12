@@ -1,3 +1,1 @@
-# Command Reference: `cml-tensorboard-dev`
-
-Return a link to a Tensorboard.dev page.
+Content migrated to <https://cml.dev/doc/ref/tensorboard-dev>

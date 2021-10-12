@@ -1,3 +1,1 @@
-# Command Reference: `cml-publish`
-
-Publish an image for writing to CML report.
+Content migrated to <https://cml.dev/doc/ref/publish>

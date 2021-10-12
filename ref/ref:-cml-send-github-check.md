@@ -1,3 +1,1 @@
-# Command Reference: `cml-send-github-check`
-
-Return CML report as a check in GitHub.
+Content migrated to <https://cml.dev/doc/ref/send-github-check>

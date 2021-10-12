@@ -8,7 +8,6 @@ In future this will be moved to <https://cml.dev/doc>.
 - Tutorials
   + Outdated: [Tensorflow MNIST: GitHub Actions](https://github.com/iterative/cml/wiki/Tensorflow-Mnist-for-Github-Actions)
   + Outdated: [Tensorflow MNIST: GitLab CI](https://github.com/iterative/cml/wiki/Tensorflow-Mnist-for-Gitlab-CI)
-- Command Reference
-  + see the `ref: ` pages in the panel on the right
+- Command Reference: <https://cml.dev/doc/ref>
 - [Unsupported Features on some Backends](https://github.com/iterative/cml/wiki/Backend-Supported-Features)
-- [Contributing/Developers](https://cml.dev/doc/contributing)
+- Contributing/Developers: <https://cml.dev/doc/contributing>
