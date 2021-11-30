@@ -5,7 +5,7 @@ Feature | GitHub | GitLab | BitBucket`*`
 Native upload | :x: | :heavy_check_mark: | :x:
 `cml send-comment --update` | :heavy_check_mark: | :x: [gitlab#333000](https://gitlab.com/gitlab-org/gitlab/-/issues/333000) | :hourglass:
 `cml runner` | :heavy_check_mark: | :heavy_check_mark: | :hourglass: [cml#798](https://github.com/iterative/cml/pull/798)
-`cml send-github-check` | :heavy_check_mark: | :x: | :x:
+`cml send-github-check` | :heavy_check_mark: | :hourglass: [cml#824](https://github.com/iterative/cml/issues/824) | :x:
 
 `*` Bitbucket Cloud is supported, but not Bitbucket Server
 
