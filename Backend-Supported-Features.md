@@ -3,7 +3,7 @@ All CML commands are supported on all backends. Exceptions are listed below.
 Feature | GitHub | GitLab | BitBucket`*`
 ------- | ------ | ------ | ------------
 `cml publish --native` | :x: [cli#1895](https://github.com/cli/cli/issues/1895) | :heavy_check_mark: | :heavy_check_mark:
-`cml send-comment --update` | :heavy_check_mark: | :x: [gitlab#333000](https://gitlab.com/gitlab-org/gitlab/-/issues/333000) | :hourglass:
+`cml send-comment --update` | :heavy_check_mark: | :x: [gitlab#333000](https://gitlab.com/gitlab-org/gitlab/-/issues/333000) | :heavy_check_mark:
 `cml runner` | :heavy_check_mark: | :heavy_check_mark: | :hourglass: [cml#798](https://github.com/iterative/cml/pull/798)
 `cml send-github-check` | :heavy_check_mark: | :hourglass: [cml#824](https://github.com/iterative/cml/issues/824) | :x:
 `cml pr --auto-merge` | :heavy_check_mark: | :heavy_check_mark: | ⚠️ [BCLOUD-14286](https://jira.atlassian.com/browse/BCLOUD-14286)
