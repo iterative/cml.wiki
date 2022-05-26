@@ -7,5 +7,5 @@ Feature | GitHub | GitLab | BitBucket`*`
 `cml send-github-check` | :heavy_check_mark: | :hourglass: [cml#824](https://github.com/iterative/cml/issues/824) | :x:
 `cml pr {--merge,--rebase,--squash}` | :heavy_check_mark: | :heavy_check_mark: | ⚠️ [BCLOUD-14286](https://jira.atlassian.com/browse/BCLOUD-14286)
 
-`*` Bitbucket Cloud is supported, but not Bitbucket Server
+`*` Bitbucket Cloud is supported, but not Bitbucket Data Center (formerly Bitbucket Server) [cml#140](https://github.com/iterative/cml/issues/140)
 
