@@ -8,5 +8,9 @@ Feature | GitHub | GitLab | BitBucket`*`
 `cml pr {--merge,--rebase,--squash}` | :heavy_check_mark: | :heavy_check_mark: | ⚠️ [BCLOUD-14286](https://jira.atlassian.com/browse/BCLOUD-14286)
 [`setup-cml`](https://github.com/iterative/setup-cml) | :heavy_check_mark: | :x: | :x:
 
+Feature | AWS | Azure | GCP
+------- | --- | ----- | ---
+`cml runner --cloud-permission-set` | :heavy_check_mark: | :x: | :heavy_check_mark:
+
 `*` Bitbucket Cloud is supported, but not Bitbucket Data Center (formerly Bitbucket Server) [cml#140](https://github.com/iterative/cml/issues/140)
 
