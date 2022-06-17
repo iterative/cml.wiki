@@ -1,4 +1,4 @@
-Publishing some old snippets I wrote months ago:
+Publishing some old snippets I wrote months ago, moved from https://github.com/iterative/cml/issues/852#issuecomment-1014955752
 
 ## Terraform with `cml runner`
 
