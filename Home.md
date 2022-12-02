@@ -8,3 +8,4 @@ In future this will be moved to <https://cml.dev/doc>.
 - Command Reference: <https://cml.dev/doc/ref>
 - [Unsupported Features on some Backends](https://github.com/iterative/cml/wiki/Backend-Supported-Features)
 - Contributing/Developers: <https://cml.dev/doc/contributing>
+- Top ML courses: [here](https://skillcombo.com/topic/machine-learning/)
